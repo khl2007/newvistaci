@@ -1,0 +1,154 @@
+{
+    "header": {
+        "auth": {
+            "login": "Iniciar Sesión",
+            "signUp": "Registrarse",
+            "logout": "Cerrar Sesión"
+        },
+        "nav": {
+            "home": "Inicio",
+            "experiences": "Experiencias",
+            "offers": "Ofertas",
+            "about": "Sobre Nosotros",
+            "contact": "Contáctanos"
+        }
+    },
+    "hero": {
+        "title": "VIP CALL",
+        "subtitle": "Pedidos de Lujo al Alcance de tu Mano",
+        "tagline": "Pedidos Digitales al Alcance de tu Mano",
+        "availability": "Servicio disponible actualmente solo en Grand Cinemas, sucursal Al-Andalus",
+        "qrInstruction": "¡Solo escanea el código en tu asiento para obtener el menú en tu teléfono y hacer tu pedido!"
+    },
+    "main": {
+        "welcome": "Bienvenido",
+        "nowShowing": "En Cartelera",
+        "comingSoon": "Próximamente"
+    },
+    "movie": {
+        "playTrailer": "Reproducir Tráiler",
+        "bookNow": "Reservar Ahora",
+        "cast": "Reparto",
+        "director": "Director",
+        "rating": "Clasificación",
+        "cinemaLocation": "Grand Al-Andalus",
+        "allExperiences": "Experiencia de Película: Todas las Experiencias",
+        "noShowtimes": "No hay horarios disponibles para la fecha seleccionada."
+    },
+    "booking": {
+        "timeRemaining": "Tiempo Restante",
+        "sessionExpiredTitle": "Sesión Expirada",
+        "sessionExpired": "Por seguridad, tu sesión ha expirado. Tus asientos reservados han sido liberados.",
+        "sessionExpiredAction": "Volver a la Página de la Película",
+        "seatSelectionTitle": "Elegir Asientos",
+        "screen": "Pantalla",
+        "orderSummary": "Resumen del Pedido",
+        "continue": "Siguiente",
+        "youSelected": "Has seleccionado",
+        "seats": "asientos",
+        "noSeatsSelected": "No se han seleccionado asientos",
+        "reservingSeatsTitle": "Reservando Asientos...",
+        "reservingSeatsDescription": "Por favor espera mientras confirmamos tu selección.",
+        "seatsReservedTitle": "¡Asientos Reservados Exitosamente!",
+        "seatsReservedDescription": "Ahora serás redirigido para completar el pago.",
+        "reservationErrorTitle": "Error al Reservar Asientos",
+        "seatUnavailableError": "Uno de tus asientos seleccionados ya no está disponible. El mapa ha sido actualizado.",
+        "seatSelectionErrorTitle": "Error al Seleccionar Asiento",
+        "seatSelectionErrorDescription": "No puedes dejar un asiento vacío entre asientos seleccionados o reservados.",
+        "seatKey": {
+            "available": "Disponible",
+            "unavailable": "Reservado",
+            "selected": "Seleccionado"
+        }
+    },
+    "checkout": {
+        "pageTitle": "Comprar Entradas",
+        "bookingErrorTitle": "Error de Reserva",
+        "customerInfo": {
+            "title": "Información del Cliente",
+            "loggedInDescription": "Por favor confirma tu información para completar la reserva.",
+            "guestDescription": "Ingresa tu información como invitado para continuar, o inicia sesión/regístrate.",
+            "nameLabel": "Nombre Completo",
+            "emailLabel": "Correo Electrónico",
+            "phoneLabel": "Número de Teléfono",
+            "addressLabel": "Dirección",
+            "birthDateLabel": "Fecha de Nacimiento",
+            "accountTitle": "¿Tienes una cuenta?",
+            "loginButton": "Iniciar Sesión para Continuar",
+            "signupButton": "Crear una Nueva Cuenta",
+            "ageConfirmation": "Confirmo que todos los titulares de entradas tienen la edad suficiente para la clasificación {rating} de esta película."
+        },
+        "payment": {
+            "title": "Pago",
+            "description": "El pago se realizará en la taquilla. Esta reserva confirma tus asientos.",
+            "instructions": "Has elegido pagar en el cine.<br />Por favor llega al menos 15 minutos antes de la función para recoger tus entradas.",
+            "confirmBooking": "Siguiente",
+            "confirmingBooking": "Confirmando Reserva...",
+            "payWithCard": "Pagar con Tarjeta de Crédito"
+        },
+        "concessions": {
+            "title": "Bar de Refrigerios",
+            "description": "Elige de nuestra selección de refrigerios y bebidas.",
+            "add": "Agregar",
+            "tabs": {
+                "combos": "Combos",
+                "popcorn": "Palomitas",
+                "drinks": "Bebidas",
+                "snacks": "Refrigerios"
+            }
+        },
+        "orderSummary": {
+            "title": "Resumen del Pedido",
+            "tickets": "Entradas",
+            "concessions": "Refrigerios",
+            "subtotal": "Subtotal",
+            "total": "Total",
+            "currency": "SAR"
+        }
+    },
+    "profile": {
+        "title": "Mi Perfil",
+        "personalInfo": "Información Personal",
+        "bookingHistory": "Historial de Reservas",
+        "editProfile": "Editar Perfil",
+        "changePassword": "Cambiar Contraseña",
+        "logout": "Cerrar Sesión"
+    },
+    "auth": {
+        "login": {
+            "title": "Iniciar Sesión",
+            "email": "Correo Electrónico",
+            "password": "Contraseña",
+            "submit": "Iniciar Sesión",
+            "forgotPassword": "¿Olvidaste tu contraseña?",
+            "noAccount": "¿No tienes cuenta?",
+            "signup": "Regístrate"
+        },
+        "signup": {
+            "title": "Crear Cuenta",
+            "name": "Nombre Completo",
+            "email": "Correo Electrónico",
+            "password": "Contraseña",
+            "confirmPassword": "Confirmar Contraseña",
+            "submit": "Crear Cuenta",
+            "hasAccount": "¿Ya tienes cuenta?",
+            "login": "Inicia Sesión"
+        }
+    },
+    "common": {
+        "loading": "Cargando...",
+        "error": "Error",
+        "success": "Éxito",
+        "cancel": "Cancelar",
+        "save": "Guardar",
+        "edit": "Editar",
+        "delete": "Eliminar",
+        "back": "Atrás",
+        "next": "Siguiente",
+        "previous": "Anterior",
+        "close": "Cerrar",
+        "confirm": "Confirmar",
+        "yes": "Sí",
+        "no": "No"
+    }
+} 

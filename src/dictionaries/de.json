@@ -1,0 +1,245 @@
+
+{
+    "header": {
+        "auth": {
+            "login": "Login",
+            "signUp": "Sign Up",
+            "logout": "Logout"
+        },
+        "nav": {
+            "home": "Home",
+            "experiences": "Experiences",
+            "offers": "Offers",
+            "about": "About Us",
+            "contact": "Contact Us"
+        }
+    },
+    "hero": {
+        "title": "VIP CALL",
+        "subtitle": "Luxury Ordering at Your Fingertips",
+        "tagline": "Digital Ordering at Your Fingertip",
+        "availability": "Service currently available only at Grand Cinemas, Al-Andalus branch",
+        "qrInstruction": "Just scan the code on your seat to get the menu on your phone and place your order!"
+    },
+    "main": {
+        "welcome": "Welcome",
+        "nowShowing": "Now Showing",
+        "comingSoon": "Coming Soon"
+    },
+    "movie": {
+        "playTrailer": "Play Trailer",
+        "bookNow": "Book Now",
+        "cast": "Cast",
+        "director": "Director",
+        "rating": "Rating",
+        "cinemaLocation": "Grand Al-Andalus",
+        "allExperiences": "Movie Experience : All Experiences",
+        "noShowtimes": "No showtimes available for the selected date."
+    },
+    "booking": {
+        "timeRemaining": "Time Remaining",
+        "sessionExpiredTitle": "Session Expired",
+        "sessionExpired": "For security, your session has expired. Your reserved seats have been released.",
+        "sessionExpiredAction": "Return to Movie Page",
+        "seatSelectionTitle": "Choose Seats",
+        "screen": "Screen",
+        "orderSummary": "Order Summary",
+        "continue": "Next",
+        "youSelected": "You selected",
+        "seats": "seats",
+        "noSeatsSelected": "No seats selected",
+        "reservingSeatsTitle": "Reserving Seats...",
+        "reservingSeatsDescription": "Please wait while we confirm your selection.",
+        "seatsReservedTitle": "Seats Reserved Successfully!",
+        "seatsReservedDescription": "You will now be redirected to complete payment.",
+        "reservationErrorTitle": "Seat Reservation Error",
+        "seatUnavailableError": "One of your selected seats is no longer available. The map has been updated.",
+        "seatSelectionErrorTitle": "Seat Selection Error",
+        "seatSelectionErrorDescription": "You cannot leave a single empty seat between selected or booked seats.",
+        "seatKey": {
+            "available": "Available",
+            "unavailable": "Booked",
+            "selected": "Selected"
+        }
+    },
+    "checkout": {
+        "pageTitle": "Buy Tickets",
+        "bookingErrorTitle": "Booking Error",
+        "customerInfo": {
+            "title": "Customer Information",
+            "loggedInDescription": "Please confirm your information to complete the booking.",
+            "guestDescription": "Enter your information as a guest to proceed, or log in/sign up.",
+            "nameLabel": "Full Name",
+            "emailLabel": "Email",
+            "phoneLabel": "Phone Number",
+            "addressLabel": "Address",
+            "birthDateLabel": "Date of Birth",
+            "accountTitle": "Have an account?",
+            "loginButton": "Login to Continue",
+            "signupButton": "Create a New Account",
+            "ageConfirmation": "I confirm that all ticket holders are old enough for this movie's {rating} rating."
+        },
+        "payment": {
+            "title": "Payment",
+            "description": "Payment will be made at the ticket counter. This reservation confirms your seats.",
+            "instructions": "You have chosen to pay at the cinema.<br />Please arrive at least 15 minutes before showtime to collect your tickets.",
+            "confirmBooking": "Next",
+            "confirmingBooking": "Confirming Booking...",
+            "payWithCard": "Pay with Credit Card"
+        },
+        "concessions": {
+            "title": "Snack Bar",
+            "description": "Choose from our selection of snacks and drinks.",
+            "add": "Add",
+            "tabs": {
+                "combos": "Combos",
+                "popcorn": "Popcorn",
+                "drinks": "Drinks",
+                "snacks": "Snacks"
+            }
+        },
+        "orderSummary": {
+            "title": "Tickets",
+            "experience": "Experience",
+            "time": "Time",
+            "screen": "Screen",
+            "seats": "Seats",
+            "row": "Row",
+            "seat": "Seat",
+            "concessions": "Concessions",
+            "tickets": "Tickets",
+            "total": "Total"
+        },
+        "ageRestriction": {
+            "title": "Age Restriction Warning",
+            "description": "This movie is rated {rating}. Based on your profile, you may not be old enough to watch this movie. Do you want to proceed with the booking?",
+            "cancel": "Go Back",
+            "continue": "Continue Anyway"
+        }
+    },
+    "confirmation": {
+        "title": "Your Booking is Confirmed!",
+        "subtitle": "A copy of this ticket has been sent to",
+        "cinemaName": "Grand Cinemas",
+        "cinemaLocation": "Al-Andalus Mall",
+        "qrInstruction": "Scan this code at the entrance",
+        "screen": "Screen",
+        "tickets": "Tickets",
+        "bookingFor": "Booking for",
+        "total": "Total",
+        "printTicket": "Print Ticket",
+        "backToHome": "Back to Home"
+    },
+    "login": {
+        "title": "Login",
+        "welcomeTitle": "Welcome",
+        "description": "Enter your email to log in",
+        "emailLabel": "Email",
+        "passwordLabel": "Password",
+        "loginButton": "Login",
+        "loggingIn": "Logging in...",
+        "noAccount": "Don't have an account?",
+        "signUpLink": "Register",
+        "forgotPassword": "Forgot Password?",
+        "orLoginWith": "or login with",
+        "errorTitle": "Login Error",
+        "errors": {
+            "Invalidemail": "Invalid email",
+            "Passwordmustbeatleast6characters": "Password must be at least 6 characters",
+            "Incorrectemailorpassword": "Incorrect email or password"
+        }
+    },
+    "signup": {
+        "title": "Create an Account",
+        "welcomeTitle": "Welcome",
+        "description": "Enter your information to create a new account",
+        "usernameLabel": "Username",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone Number",
+        "passwordLabel": "Password",
+        "confirmPasswordLabel": "Confirm Password",
+        "birthDateLabel": "Date of Birth",
+        "pickDate": "Pick a date",
+        "createAccountButton": "Register",
+        "creatingAccount": "Creating account...",
+        "haveAccount": "Already have an account?",
+        "loginLink": "Login",
+        "orSignUpWith": "or sign up with",
+        "errorTitle": "Sign Up Error",
+        "errors": {
+            "Usernamemustbeatleast3characters": "Username must be at least 3 characters",
+            "Invalidemail": "Invalid email",
+            "Passwordmustbeatleast6characters": "Password must be at least 6 characters",
+            "Passwordsdonotmatch": "Passwords do not match",
+            "Invalidphonenumber": "Invalid phone number",
+            "Invalidcountrycode": "Invalid country code",
+            "Thisemailisalreadyregistered": "This email is already registered",
+            "Invaliddateofbirth": "Invalid date of birth"
+        }
+    },
+    "forgotPassword": {
+        "title": "Reset Password",
+        "description": "Enter your email and we'll send you a link to reset your password.",
+        "emailLabel": "Email Address",
+        "submitButton": "Send Reset Link",
+        "backToLogin": "Back to Login",
+        "errorTitle": "Error",
+        "successTitle": "Email Sent",
+        "successDescription": "If an account with this email exists, you will receive a password reset link."
+    },
+    "resetPassword": {
+        "title": "Reset Your Password",
+        "description": "Enter a new password for your account.",
+        "passwordLabel": "New Password",
+        "confirmPasswordLabel": "Confirm New Password",
+        "submitButton": "Save New Password",
+        "backToLogin": "Back to Login",
+        "errorTitle": "Error",
+        "successTitle": "Password Changed",
+        "successDescription": "Your password has been successfully updated. You can now log in."
+    },
+    "profile": {
+        "title": "Profile",
+        "logout": "Logout",
+        "upcomingBookings": "My Upcoming Bookings",
+        "bookingHistory": "Booking History",
+        "noUpcomingBookings": "You have no upcoming bookings.",
+        "noPastBookings": "You have no past bookings.",
+        "bookingCard": {
+            "cinemaLocation": "Grand Al-Andalus",
+            "screen": "Screen",
+            "seats": "Seats",
+            "viewTicket": "View Ticket",
+            "backToHome": "Back to Home"
+        }
+    },
+    "emails": {
+        "passwordReset": {
+            "subject": "Grand Cinemas Password Reset",
+            "body": "You requested a password reset. Click the following link to set a new password: {resetLink}"
+        }
+    },
+    "footer": {
+        "downloadApp": "Download the mobile app",
+        "movies": "Movies",
+        "nowShowing": "Now Showing",
+        "comingSoon": "Coming Soon",
+        "quickLinks": "Quick Links",
+        "followUs": "Follow Us",
+        "copyright": "Copyright",
+        "rightsReserved": "All rights reserved.",
+        "links": {
+            "home": "Home",
+            "experiences": "Experiences",
+            "offers": "Offers",
+            "about": "About Us",
+            "terms": "Terms & Conditions",
+            "contact": "Contact Us"
+        }
+    },
+    "notFound": {
+        "title": "Page Not Found",
+        "subtitle": "Sorry, the page you are looking for does not exist or has been moved.",
+        "button": "Back to Home"
+    }
+}

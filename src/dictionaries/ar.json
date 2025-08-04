@@ -1,0 +1,245 @@
+
+{
+    "header": {
+        "auth": {
+            "login": "تسجيل الدخول",
+            "signUp": "التسجيل",
+            "logout": "تسجيل الخروج"
+        },
+        "nav": {
+            "home": "الصفحة الرئيسية",
+            "experiences": "التجارب",
+            "offers": "عروض",
+            "about": "معلومات عنا",
+            "contact": "اتصل بنا"
+        }
+    },
+    "hero": {
+        "title": "VIP CALL",
+        "subtitle": "رفاهية الطلب بين يديك",
+        "tagline": "Digital Ordering at Your Fingertip",
+        "availability": "الخدمة حالياً متاحة فقط في جراند سينما فرع الأندلس",
+        "qrInstruction": "فقط امسح الرمز الخاص بمقعدك للحصول على المنيو على هاتفك ووضع الطلب!"
+    },
+    "main": {
+        "welcome": "أهلاً بك",
+        "nowShowing": "يعرض الآن",
+        "comingSoon": "قريباً"
+    },
+    "movie": {
+        "playTrailer": "تشغيل مقدمة الفيلم",
+        "bookNow": "احجز الآن",
+        "cast": "فريق التمثيل",
+        "director": "المخرج",
+        "rating": "التقييم",
+        "cinemaLocation": "جراند الأندلس",
+        "allExperiences": "تجربة الفيلم : كل التجارب",
+        "noShowtimes": "لا توجد عروض متاحة للتاريخ المحدد."
+    },
+    "booking": {
+        "timeRemaining": "الوقت المتبقي",
+        "sessionExpiredTitle": "انتهت الجلسة",
+        "sessionExpired": "لأسباب أمنية، انتهت صلاحية جلستك. تم تحرير المقاعد المحجوزة.",
+        "sessionExpiredAction": "العودة لصفحة الفيلم",
+        "seatSelectionTitle": "اختيار المقعد",
+        "screen": "الشاشة",
+        "orderSummary": "ملخص الطلب",
+        "continue": "تابع",
+        "youSelected": "لقد اخترت",
+        "seats": "مقاعد",
+        "noSeatsSelected": "لم يتم اختيار مقاعد",
+        "reservingSeatsTitle": "جاري حجز المقاعد...",
+        "reservingSeatsDescription": "يرجى الانتظار بينما نؤكد اختيارك.",
+        "seatsReservedTitle": "تم حجز المقاعد بنجاح!",
+        "seatsReservedDescription": "سيتم توجيهك الآن لإتمام الدفع.",
+        "reservationErrorTitle": "خطأ في حجز المقاعد",
+        "seatUnavailableError": "أحد المقاعد التي اخترتها لم يعد متاحًا. تم تحديث الخريطة.",
+        "seatSelectionErrorTitle": "خطأ في اختيار المقعد",
+        "seatSelectionErrorDescription": "لا يمكنك ترك مقعد واحد فارغ بين المقاعد المختارة أو المحجوزة.",
+        "seatKey": {
+            "available": "متوفرة",
+            "unavailable": "محجوز",
+            "selected": "مختارة"
+        }
+    },
+    "checkout": {
+        "pageTitle": "إتمام الحجز",
+        "bookingErrorTitle": "خطأ في الحجز",
+        "customerInfo": {
+            "title": "معلومات العميل",
+            "loggedInDescription": "يرجى تأكيد معلوماتك لإكمال الحجز.",
+            "guestDescription": "أدخل معلوماتك كضيف للمتابعة، أو قم بتسجيل الدخول/التسجيل.",
+            "nameLabel": "الاسم الكامل",
+            "emailLabel": "البريد الإلكتروني",
+            "phoneLabel": "رقم الهاتف",
+            "addressLabel": "العنوان",
+            "birthDateLabel": "تاريخ الميلاد",
+            "accountTitle": "هل لديك حساب؟",
+            "loginButton": "تسجيل الدخول للمتابعة",
+            "signupButton": "إنشاء حساب جديد",
+            "ageConfirmation": "أؤكد أن جميع حاملي التذاكر يبلغون من العمر ما يكفي لتقييم هذا الفيلم {rating}."
+        },
+        "payment": {
+            "title": "الدفع",
+            "description": "سيتم الدفع عند شباك التذاكر. هذا الحجز يؤكد مقاعدك.",
+            "instructions": "لقد اخترت الدفع في السينما.<br />يرجى الوصول قبل 15 دقيقة على الأقل من وقت العرض لاستلام تذاكرك.",
+            "confirmBooking": "تأكيد الحجز",
+            "confirmingBooking": "جاري تأكيد الحجز...",
+            "payWithCard": "ادفع بالبطاقة الائتمانية"
+        },
+        "concessions": {
+            "title": "أضف إلى طلبك",
+            "description": "اختر من مجموعتنا من الوجبات الخفيفة والمشروبات.",
+            "add": "أضف",
+            "tabs": {
+                "combos": "الكومبو",
+                "popcorn": "الفشار",
+                "drinks": "المشروبات",
+                "snacks": "الوجبات الخفيفة"
+            }
+        },
+        "orderSummary": {
+            "title": "ملخص الطلب",
+            "experience": "التجربة",
+            "time": "الوقت",
+            "screen": "الشاشة",
+            "seats": "المقاعد",
+            "row": "صف",
+            "seat": "مقعد",
+            "concessions": "المأكولات والمشروبات",
+            "tickets": "تذاكر",
+            "total": "المجموع"
+        },
+        "ageRestriction": {
+            "title": "تحذير بشأن قيود العمر",
+            "description": "هذا الفيلم مصنف {rating}. بناءً على ملفك الشخصي، قد لا تكون كبيرًا بما يكفي لمشاهدة هذا الفيلم. هل ترغب في متابعة الحجز؟",
+            "cancel": "العودة",
+            "continue": "المتابعة على أي حال"
+        }
+    },
+    "confirmation": {
+        "title": "تم تأكيد حجزك!",
+        "subtitle": "تم إرسال نسخة من هذه التذكرة إلى",
+        "cinemaName": "جراند سينما",
+        "cinemaLocation": "الأندلس مول",
+        "qrInstruction": "امسح هذا الرمز عند المدخل",
+        "screen": "شاشة",
+        "tickets": "تذاكر",
+        "bookingFor": "الحجز لـ",
+        "total": "المجموع",
+        "printTicket": "طباعة التذكرة",
+        "backToHome": "العودة إلى الرئيسية"
+    },
+    "login": {
+        "title": "تسجيل الدخول",
+        "welcomeTitle": "أهلاً بك",
+        "description": "أدخل بريدك الإلكتروني لتسجيل الدخول",
+        "emailLabel": "البريد الإلكتروني",
+        "passwordLabel": "كلمة المرور",
+        "loginButton": "تسجيل الدخول",
+        "loggingIn": "جاري تسجيل الدخول...",
+        "noAccount": "ليس لديك حساب؟",
+        "signUpLink": "التسجيل",
+        "forgotPassword": "هل نسيت كلمة المرور؟",
+        "orLoginWith": "أو سجل الدخول باستخدام",
+        "errorTitle": "خطأ في تسجيل الدخول",
+        "errors": {
+            "Invalidemail": "البريد الإلكتروني غير صالح",
+            "Passwordmustbeatleast6characters": "كلمة المرور يجب أن تكون 6 أحرف على الأقل",
+            "Incorrectemailorpassword": "البريد الإلكتروني أو كلمة المرور غير صحيحة"
+        }
+    },
+    "signup": {
+        "title": "إنشاء حساب",
+        "welcomeTitle": "أهلاً بك",
+        "description": "أدخل معلوماتك لإنشاء حساب جديد",
+        "usernameLabel": "اسم المستخدم",
+        "emailLabel": "البريد الإلكتروني",
+        "phoneLabel": "رقم الهاتف",
+        "passwordLabel": "كلمة المرور",
+        "confirmPasswordLabel": "تأكيد كلمة المرور",
+        "birthDateLabel": "تاريخ الميلاد",
+        "pickDate": "اختر تاريخًا",
+        "createAccountButton": "إنشاء حساب",
+        "creatingAccount": "جاري الإنشاء...",
+        "haveAccount": "هل لديك حساب بالفعل؟",
+        "loginLink": "تسجيل الدخول",
+        "orSignUpWith": "أو سجل باستخدام",
+        "errorTitle": "خطأ في التسجيل",
+        "errors": {
+            "Usernamemustbeatleast3characters": "اسم المستخدم يجب أن يكون 3 أحرف على الأقل",
+            "Invalidemail": "البريد الإلكتروني غير صالح",
+            "Passwordmustbeatleast6characters": "كلمة المرور يجب أن تكون 6 أحرف على الأقل",
+            "Passwordsdonotmatch": "كلمتا المرور غير متطابقتين",
+            "Invalidphonenumber": "رقم الهاتف غير صالح",
+            "Invalidcountrycode": "رمز الدولة غير صالح",
+            "Thisemailisalreadyregistered": "هذا البريد الإلكتروني مسجل بالفعل",
+            "Invaliddateofbirth": "تاريخ الميلاد غير صالح"
+        }
+    },
+    "forgotPassword": {
+        "title": "إعادة تعيين كلمة المرور",
+        "description": "أدخل بريدك الإلكتروني وسنرسل لك رابطًا لإعادة تعيين كلمة المرور.",
+        "emailLabel": "البريد الإلكتروني",
+        "submitButton": "إرسال رابط إعادة التعيين",
+        "backToLogin": "العودة إلى تسجيل الدخول",
+        "errorTitle": "خطأ",
+        "successTitle": "تم إرسال البريد الإلكتروني",
+        "successDescription": "إذا كان هناك حساب مرتبط بهذا البريد الإلكتروني، فستتلقى رابطًا لإعادة تعيين كلمة المرور."
+    },
+    "resetPassword": {
+        "title": "إعادة تعيين كلمة المرور",
+        "description": "أدخل كلمة المرور الجديدة لحسابك.",
+        "passwordLabel": "كلمة المرور الجديدة",
+        "confirmPasswordLabel": "تأكيد كلمة المرور الجديدة",
+        "submitButton": "حفظ كلمة المرور الجديدة",
+        "backToLogin": "العودة إلى تسجيل الدخول",
+        "errorTitle": "خطأ",
+        "successTitle": "تم تغيير كلمة المرور",
+        "successDescription": "تم تحديث كلمة المرور بنجاح. يمكنك الآن تسجيل الدخول."
+    },
+    "profile": {
+        "title": "الملف الشخصي",
+        "logout": "تسجيل الخروج",
+        "upcomingBookings": "حجوزاتي القادمة",
+        "bookingHistory": "سجل الحجوزات",
+        "noUpcomingBookings": "لا يوجد لديك حجوزات قادمة.",
+        "noPastBookings": "لا يوجد لديك حجوزات سابقة.",
+        "bookingCard": {
+            "cinemaLocation": "جراند الأندلس",
+            "screen": "شاشة",
+            "seats": "مقاعد",
+            "viewTicket": "عرض التذكرة",
+            "backToHome": "العودة إلى الرئيسية"
+        }
+    },
+    "emails": {
+        "passwordReset": {
+            "subject": "إعادة تعيين كلمة مرور جراند سينما",
+            "body": "لقد طلبت إعادة تعيين كلمة المرور. انقر على الرابط التالي لتعيين كلمة مرور جديدة: {resetLink}"
+        }
+    },
+    "footer": {
+        "downloadApp": "قم بتنزيل تطبيق الجوال",
+        "movies": "الأفلام",
+        "nowShowing": "يعرض الآن",
+        "comingSoon": "قريباً",
+        "quickLinks": "روابط سريعة",
+        "followUs": "تابعنا",
+        "copyright": "حقوق النشر",
+        "rightsReserved": "كل الحقوق محفوظة.",
+        "links": {
+            "home": "الصفحة الرئيسية",
+            "experiences": "التجارب",
+            "offers": "عروض",
+            "about": "معلومات عنا",
+            "terms": "الأحكام والشروط",
+            "contact": "اتصل بنا"
+        }
+    },
+    "notFound": {
+        "title": "الصفحة غير موجودة",
+        "subtitle": "عذراً، الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+        "button": "العودة إلى الرئيسية"
+    }
+}
